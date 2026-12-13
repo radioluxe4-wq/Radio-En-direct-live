@@ -1,0 +1,6 @@
+{
+  "name": "OndeLive",
+  "description": "Écoutez les radios d'actualités et du monde entier en direct avec un lecteur minimaliste et enregistrez vos émissions en MP3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
